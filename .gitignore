@@ -1,0 +1,10 @@
+# brutos da ANEEL: baixar pelos links em docs/fontes_dados.md (arquivos de até 128 MB)
+dados/00_brutos/aneel_*/
+# gerados pelo script 01 a partir dos brutos
+dados/01_processados/continuidade/
+dados/01_processados/manifestacoes/
+dados/01_processados/ouvidoria_aneel_2014_2026.parquet
+dados/01_processados/painel_municipio_mes.parquet
+dados/01_processados/censo2022_municipios.parquet
+__pycache__/
+dados/01_processados/painel_municipio_ano.parquet

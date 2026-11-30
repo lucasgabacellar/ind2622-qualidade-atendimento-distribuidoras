@@ -1,0 +1,6 @@
+pandas>=2.3
+numpy>=2.3
+scikit-learn>=1.9
+threadpoolctl>=3.7
+pyarrow>=24.0
+duckdb>=1.1

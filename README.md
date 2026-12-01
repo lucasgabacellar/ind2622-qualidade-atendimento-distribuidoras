@@ -43,6 +43,8 @@ Os quatro CSV Reader leem os arquivos da pasta `data` do próprio workflow (Curr
 
 O workflow tem quatro partes: (1) leitura da base de municípios; (2) Q2, que resume por distribuidora, junta IASC e ligações, calcula as duas variáveis, padroniza e agrupa; (3) preparação da Q1, com log e distribuidora em colunas 0/1; (4) Q1, com cinco regressões lineares e o gradient boosting em validação cruzada.
 
+A Q2 roda inteira no KNIME, sem script à parte: os resultados ficam nos nós do workflow e em [`docs/plano_e_resultados.md`](docs/plano_e_resultados.md).
+
 ## Como gerar o R² da Questão 1 em validação cruzada
 
 O gráfico de R² por conjunto de variáveis (regressão linear e gradient boosting, validação cruzada de 5 partes) sai de um script Python. Testado com Python 3.13. Na raiz do repositório:
